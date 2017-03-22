@@ -4,8 +4,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ### Make an issue
 
-1. Create a new issue on the [p5js.org github repository](https://github.com/lmccart/p5js.org) listing the examples you are creating with your name, so efforts aren't duplicated.
-
+1. Create a new issue on the [p5js.js-website github repository](https://github.com/processing/p5.js-website) listing the examples you are creating with your name, so efforts aren't duplicated.
 
 ### Create your example
 
@@ -25,7 +24,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ### Add your example to p5js.org
 
-1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [examples/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/examples/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
+1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [examples/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/examples/examples_src) of the [p5js.org-website repository](https://github.com/processing/p5.js-website). 
   * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
   * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. The name of the link on the examples page is taken from the @name field in the JS file.
 
