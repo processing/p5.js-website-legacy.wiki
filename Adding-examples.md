@@ -9,7 +9,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ## Make an issue
 
-1. Create a new issue on the [p5js.org github repository](https://github.com/lmccart/p5js.org) listing the examples you are creating with your name, so efforts aren't duplicated.
+1. Create a new issue on the [p5js.org github repository](https://github.com/processing/p5.js-website) listing the examples you are creating with your name, so efforts aren't duplicated.
 
 
 ## Create your example
