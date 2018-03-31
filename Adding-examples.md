@@ -39,7 +39,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 3. If you have any extra files that need to be included (images, JSON, etc), place them in the [src/data/examples/assets](https://github.com/processing/p5.js-website/tree/master/src/data/examples/assets) folder. Try to keep these files small.
 
-3. Make sure you have [nodejs](http://nodejs.org) installed. (Node is the tool we use to automatically build the examples page and individual pages for each example.) Using the command line, navigate to the [examples/build_examples/](https://github.com/lmccart/p5js.org/tree/master/examples/build_examples/) folder. First run the Node Package Manager to automatically install the packages we have listed as dependencies:
+3. Make sure you have [nodejs](http://nodejs.org) and [grunt-cli](https://gruntjs.com/getting-started) installed. (Node is the tool we use to automatically build the examples page and individual pages for each example.) Using the command line, navigate to the [examples/build_examples/](https://github.com/lmccart/p5js.org/tree/master/examples/build_examples/) folder. First run the Node Package Manager to automatically install the packages we have listed as dependencies:
   ```
   npm install
   ```
