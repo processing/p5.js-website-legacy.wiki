@@ -9,7 +9,7 @@
 ## For contributors working on translations
 1. Make sure `git status` is clean, otherwise run `grunt` first to update checklist.
 2. Check `i18n-tracking.yml` file for pending translations entries.
-3. Translate said entries (or leave as it if translation doesn't need amending.
+3. Translate said entries (or leave as it if translation doesn't need amending).
 4. Remove translated entries from `i18n-tracking.yml` file.
 5. Run `grunt` to generate translated files.
 6. Commit everything into git.
