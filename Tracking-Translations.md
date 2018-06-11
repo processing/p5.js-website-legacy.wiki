@@ -1,4 +1,7 @@
 # WIP
+## TODO
+1. A tracking system for references
+2. A system that can work with examples as well
 
 ## For contributors not doing translations
 1. Make changes as usual.
