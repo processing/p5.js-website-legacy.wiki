@@ -1,4 +1,4 @@
-# Below are compiled glossary links to be followed when translating anything on the website into Chinese
+## Below are compiled glossary links to be followed when translating anything on the website into Chinese
 
 ## Simplified Chinese
 * Main Glossary - https://docs.google.com/spreadsheets/d/1yowXBskrVbCCrKtCRel3LTta_t3oXJN_RkK4AOchLGM/edit?usp=sharing
