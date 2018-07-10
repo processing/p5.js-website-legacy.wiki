@@ -5,9 +5,8 @@
 
 ## For contributors not doing translations
 1. Make changes as usual.
-2. Run the build step with `grunt` at least once before committing the final changes.
-3. If `i18n-tracking.yml` file is changed after running build step, commit it along with other changes into git as well.
-4. Push or create PR as usual.
+2. Commit as usual, the precommit step will run and diff/add the changes.
+3. Push or create PR as usual.
 
 ## For contributors working on translations
 1. Make sure `git status` is clean, otherwise run `grunt` first to update checklist.
