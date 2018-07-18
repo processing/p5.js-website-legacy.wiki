@@ -41,7 +41,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ## Add your example to p5js.org
 
-1. Place the JS file with your code and heading (do not include the HTML or p5.js files) in [`src/data/examples/en/`](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/) of your local repository.
+1. Place the JS file with your code and heading (do not include the HTML or p5.js files) in `src/data/examples/en/` of your local repository.
   * The subfolder the file is placed in determines the topic heading the examples displays under on [p5js.org/examples](https://p5js.org/examples). Add your file into the appropriate folder, or create a new one if necessary.
   * If you create a new folder, you will also need to add the folder name to the `examples` section in the `src/data/en.yml`, `src/data/es.yml`, and `src/data/zh-Hans.yml` files in order for the headings to show up properly.
   * The filename should follow the format: `XX_name_of_your_example.js`. The XX_ prefix (starting with 00) indicates the order that the files will show up on the page.
@@ -61,10 +61,8 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 
 ## Notes about translating examples
-* All examples pages are built from `src/data/examples`.
 * Within the examples folder, there is a folder for each of the three languages we currently support: `en/`, `es/`, and `zh-Hans/`. When adding a new example, first add an English version of the file to the `en/` folder, then make sure it is duplicated in the same place in all other languages, then translate for whichever languages you can. If you have created a new folder, add entries to the YAML files with the foldername as the key.
 * The folder, file, and numbering structure should match exactly between the different languages. Do not change the filenames. The text for the example name, description, and source code are all in the .js files in the folders.
-* Assets for the examples are placed in `src/data/examples/assets`.
 * Translations for the topic headers on the example index page are done in the YAML files (`src/data/*.yml`).
 
 ## Questions?
