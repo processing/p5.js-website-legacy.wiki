@@ -17,16 +17,18 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ## Make an issue
 
-1. Create a new issue on the [p5js.org github repository](https://github.com/processing/p5.js-website) listing the examples you are creating with your name, so efforts aren't duplicated.
+1. Open a new issue on the [p5.js-website repository](https://github.com/processing/p5.js-website/issues) listing the examples you are creating with your name, so efforts aren't duplicated.
 
 
 ## Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
-  * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code. Examples should typically be 710px wide, and a recommended height is 400px. Feel free to modify these dimensions, especially the height as appropriate.
+  * Please use two spaces tabs and see this [code style guide](https://github.com/rwaldron/idiomatic.js/).
+  * Examples should typically be 710px wide, and a recommended height is 400px. You can modify these dimensions (especially the height) as appropriate.
 
-2. At the top of the JS file you create, add a heading using the template below. You can also copy and paste from another example file [here](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/00_Structure).
-  * The frame displaying your running example will default to the size you set with createCanvas() but if you'd like to specify an alternate size (maybe because you have elements outside the canvas, for example), add the @frame line.
+2. At the top of the JS file you create, add a heading using the template below.
+  * The @name field determines the title of the example and the text of it's corresponding link on the examples page.
+  * The @frame field determines the dimensions of the example frame on the page. If you leave this field out, your running example will default to the size you set with createCanvas(). If you'd like to specify an alternate size (maybe because you have elements outside the canvas, for example), include the @frame line with dimensions separated by comma.
 ```javascript
 /*
  * @name Your Example Name Here (This shows up on the examples page as well.)
@@ -39,22 +41,23 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 ## Add your example to p5js.org
 
-1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [src/data/examples/en/](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/) folder of the [p5js.org repository](https://github.com/processing/p5.js-website). 
-  * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page. If you do need to create a new folder, you will also need to add the folder name to the `examples` section near the end of both the [src/data/en.yml](https://github.com/processing/p5.js-website/tree/master/src/data/en.yml) and [src/data/es.yml](https://github.com/processing/p5.js-website/tree/master/src/data/es.yml) files in order for the headings to show up properly on the main Examples page of the website.
-  * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. The name of the link on the examples page is taken from the @name field in the JS file.
+1. Place the JS file with your code and heading (do not include the HTML or p5.js files) in [`src/data/examples/en/`](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/) of your local repository.
+  * The subfolder the file is placed in determines the topic heading the examples displays under on [p5js.org/examples](https://p5js.org/examples). Add your file into the appropriate folder, or create a new one if necessary.
+  * If you create a new folder, you will also need to add the folder name to the `examples` section in the `src/data/en.yml`, `src/data/es.yml`, and `src/data/zh-Hans.yml` files in order for the headings to show up properly.
+  * The filename should follow the format: `XX_name_of_your_example.js`. The XX_ prefix (starting with 00) indicates the order that the files will show up on the page.
 
-2. Place duplicate copies of the file in the corresponding folders in (src/data/examples/es/)[https://github.com/processing/p5.js-website/tree/master/src/data/examples/es/]. This allows us to build a spanish version of the example. Add a comment [here](https://github.com/processing/p5.js-website/issues/8) mentioning the example you've added, so we may translate the title and description text.
+2. Place duplicate copies of the file in the corresponding folders in `src/data/examples/es/`, and `src/data/examples/zh-Hans/`. This allows us to build the Spanish and Chinese versions of the example. If you know either of these languages, feel free to translate the heading text and comments.
 
-3. If you have any extra files that need to be included (images, JSON, etc), place them in the [src/data/examples/assets](https://github.com/processing/p5.js-website/tree/master/src/data/examples/assets) folder. Try to keep these files small.
+3. If you have any extra files that need to be included (images, JSON, etc), place them in the `src/data/examples/assets` folder. Try to keep these files small.
 
-4. Then,  To build everything, type:
+4. [Grunt](https://gruntjs.com/) should now be installed, and you can use it to build the website by navigating to the top level directory and typing:
   ```
   grunt server
   ```
 
 5. A local build of the p5js.org site should open in your web browser and you can navigate to the examples page to see your changes.
 
-6. Submit a pull request!
+6. Once everything is ready, submit your changes as a [pull request](https://help.github.com/articles/creating-a-pull-request).
 
 
 ## Notes about translating examples
