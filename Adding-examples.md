@@ -59,9 +59,20 @@ Examples help demonstrate different programming concepts and functionality of th
 
 
 ## Notes about translating examples
-* Within the examples folder, there is a folder for each of the three languages we currently support: `en/`, `es/`, and `zh-Hans/`. When adding a new example, first add an English version of the file to the `en/` folder, then make sure it is duplicated in the same place in all other languages, then translate for whichever languages you can. If you have created a new folder, add entries to the YAML files with the foldername as the key.
-* The folder, file, and numbering structure should match exactly between the different languages. Do not change the filenames. The text for the example name, description, and source code are all in the .js files in the folders.
-* Translations for the topic headers on the example index page are done in the YAML files (`src/data/*.yml`).
+* The [p5js.org/examples](https://p5js.org/examples) page is built from the data in [`src/data/`](https://github.com/processing/p5.js-website/tree/master/src/data).
+* Within the examples folder, there is a folder for each of the three languages we currently support: `en/`, `es/`, and `zh-Hans/`.
+* Translations for the topic headers on the example index page are done in the YML files (`src/data/*.yml`).
+
+### To add translations
+1. Locate the JS file within [`src/data/examples`] that corresponds to the example you want to add a translation for.
+2. Translate the heading and comments. Do not change variable or function names. Do not change the filename.
+3. To update a category heading on [p5js.org/examples](https://p5js.org/examples), edit the YML files at (`src/data/*.yml`).
+
+### When adding a new example
+1. First add an English version of the file to the `en/` folder, then make sure it is duplicated in the same place in all other languages, then translate for whichever languages you can.
+2. The folder, file, and numbering structure should match exactly between the different languages. Do not change the filenames. The text for the example name, description, and source code are all in the .js files in the folders.
+3. If you have created a new folder, add entries to the "Examples" section of each of the YML files (`src/data/*.yml`) with the foldername as the key.
+
 
 ## Questions?
 Email [hello@p5js.org](mailto:hello@p5js.org) for help!
