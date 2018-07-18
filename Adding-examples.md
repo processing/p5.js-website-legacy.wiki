@@ -2,10 +2,18 @@ Examples help demonstrate different programming concepts and functionality of th
 
 Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after the first two sections, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
 
-## For beginners
+## Getting started
 
-* If you are not yet familiar with GitHub we recommend checking out [this tutorial](https://guides.github.com/activities/hello-world/).
-* If you are new to contributing to p5.js, you may want to watch the [Inside p5.js](http://www.luisapereira.net/teaching/looking-inside-p5/) videos. While these videos are talking about the codebase for p5.js and not the p5js.org website, the beginning part explaining the tools used is relevant.
+0. If you are not yet familiar with GitHub we recommend checking out [this tutorial](https://guides.github.com/activities/hello-world/).
+1. Install [node.js](http://nodejs.org/), which also automatically installs the [npm](https://www.npmjs.org) package manager.
+2. [Fork](https://help.github.com/articles/fork-a-repo) the [p5.js-website repository](https://github.com/processing/p5.js-website) into your own GitHub account.
+3. [Clone](https://help.github.com/articles/cloning-a-repository/) your new fork of the repository from GitHub onto your local computer. 
+4. Using the command line, navigate to the `src/data/examples/build_examples` folder, and install all its necessary dependencies with npm.
+  ```
+  cd src/data/examples/build_examples
+  npm install
+  ```
+
 
 ## Make an issue
 
@@ -15,10 +23,10 @@ Below are the steps below to add your own. If you do not want to attempt command
 ## Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
-* Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code. Examples should typically be 710px wide, and a recommended height is 400px. Feel free to modify these dimensions, especially the height as appropriate.
+  * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code. Examples should typically be 710px wide, and a recommended height is 400px. Feel free to modify these dimensions, especially the height as appropriate.
 
 2. At the top of the JS file you create, add a heading using the template below. You can also copy and paste from another example file [here](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/00_Structure).
-* The frame displaying your running example will default to the size you set with createCanvas() but if you'd like to specify an alternate size (maybe because you have elements outside the canvas, for example), add the @frame line.
+  * The frame displaying your running example will default to the size you set with createCanvas() but if you'd like to specify an alternate size (maybe because you have elements outside the canvas, for example), add the @frame line.
 ```javascript
 /*
  * @name Your Example Name Here (This shows up on the examples page as well.)
@@ -35,14 +43,9 @@ Below are the steps below to add your own. If you do not want to attempt command
   * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page. If you do need to create a new folder, you will also need to add the folder name to the `examples` section near the end of both the [src/data/en.yml](https://github.com/processing/p5.js-website/tree/master/src/data/en.yml) and [src/data/es.yml](https://github.com/processing/p5.js-website/tree/master/src/data/es.yml) files in order for the headings to show up properly on the main Examples page of the website.
   * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. The name of the link on the examples page is taken from the @name field in the JS file.
 
-2. Place a second copy of the file in the corresponding folder in (src/data/examples/es/)[https://github.com/processing/p5.js-website/tree/master/src/data/examples/es/]. This allows us to build a spanish version of the example. Add a comment [here](https://github.com/processing/p5.js-website/issues/8) mentioning the example you've added, so we may translate the title and description text.
+2. Place duplicate copies of the file in the corresponding folders in (src/data/examples/es/)[https://github.com/processing/p5.js-website/tree/master/src/data/examples/es/]. This allows us to build a spanish version of the example. Add a comment [here](https://github.com/processing/p5.js-website/issues/8) mentioning the example you've added, so we may translate the title and description text.
 
 3. If you have any extra files that need to be included (images, JSON, etc), place them in the [src/data/examples/assets](https://github.com/processing/p5.js-website/tree/master/src/data/examples/assets) folder. Try to keep these files small.
-
-3. Make sure you have [nodejs](http://nodejs.org) and [grunt-cli](https://gruntjs.com/getting-started) installed. (Node is the tool we use to automatically build the examples page and individual pages for each example.) Using the command line, navigate to the [examples/build_examples/](https://github.com/lmccart/p5js.org/tree/master/examples/build_examples/) folder. First run the Node Package Manager to automatically install the packages we have listed as dependencies:
-  ```
-  npm install
-  ```
 
 4. Then,  To build everything, type:
   ```
@@ -52,6 +55,14 @@ Below are the steps below to add your own. If you do not want to attempt command
 5. A local build of the p5js.org site should open in your web browser and you can navigate to the examples page to see your changes.
 
 6. Submit a pull request!
+
+
+## Notes about translating examples
+* All examples pages are built from `src/data/examples`.
+* Within the examples folder, there is a folder for each of the three languages we currently support: `en/`, `es/`, and `zh-Hans/`. When adding a new example, first add an English version of the file to the `en/` folder, then make sure it is duplicated in the same place in all other languages, then translate for whichever languages you can. If you have created a new folder, add entries to the YAML files with the foldername as the key.
+* The folder, file, and numbering structure should match exactly between the different languages. Do not change the filenames. The text for the example name, description, and source code are all in the .js files in the folders.
+* Assets for the examples are placed in `src/data/examples/assets`.
+* Translations for the topic headers on the example index page are done in the YAML files (`src/data/*.yml`).
 
 ## Questions?
 Email [hello@p5js.org](mailto:hello@p5js.org) for help!
